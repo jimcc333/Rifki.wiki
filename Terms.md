@@ -1,0 +1,6 @@
+- Game: A 20 round play where the winners and losers are determined.
+- Round: A 13 turn play where all the cards in the players' hands are played according to the rules of the contract of the round.
+- Contract: Rules and scoring for a given round.
+- Turn: A 4-card play resulting in one player taking all 4 cards.
+- Trick: See Turn.
+- Trump: A suit selected by a player specific for the round. The trump suit is considered greater than the other three suits.
