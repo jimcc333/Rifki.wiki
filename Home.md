@@ -25,18 +25,21 @@ The goal of the round with this contract is to avoid taking the **king of hearts
 
 The goal of the contract is to avoid taking the queens in the round.
 - When a player doesn't have the suit of the turn, a scored card (queen) does not need to be played (if the turn is spades and a player doesn't have any spades cards, the player can play the ace of hearts instead of the queen of diamonds).
+- Each player publicly displays the queens he/she has taken.
 
 ### Contract 3: No Boys
 > Each jack or king scores -60
 
 The goal of the contract is to avoid taking the jacks and the queens in the round.
 - Just like in No Girls, a scored card does not need to be played.
+- Each player publicly displays the jacks and kings he/she has taken.
 
 ### Contract 4: No Hearts
 > Each heart scores -30
 
 The goal of the contract is to avoid taking hearts, very similar to the game of Hearts.
 - Hearts cannot be played to start a round if other suits are available and no hearts have been played.
+- Each player publicly displays the hearts he/she has taken.
 
 ### Contract 5: No Last Two
 > Each of the last two turns scores -180
@@ -56,4 +59,15 @@ The goal of this contract is to avoid taking turns.
 The goal of this contract is to take as many turns as possible. A trump suit is called by the player calling the contract.
 - If a non-trump suit is in play and a player doesn't have any of the turn suit, the player must play a trump suit if he/she has any. 
 - If a player can play a trump suit higher than what's on the table, the player must play that card. This rule applies even when the suit for the turn wasn't the trump suit.
+- Played trump cards are not displayed publicly.
 
+### Calling Contracts
+> Each player calls 3 negative contracts and 2 positive (contract 7) in one game.
+
+
+## Gameplay
+The first round begins by the dealer dealing the cards to all the players. The person left of the dealer calls a contract and plays the first card. Turns go in clockwise order. If a card of the suit of the round (the suit of the card played by the first player of the turn) is available in the next players hand, cards from that suit must be played. After a card has been played by all four players, the player who played the highest card takes the turn and plays a card for the next turn. The game continues until additional scoring is no longer possible, or when all 13 turns have been played.
+
+At the end of a round the scores of each player is tallied and recorded in the scoreboard. The available contracts in the game and the available contracts for the player who called the round are updated.
+
+At the end of 20 rounds the total scores are tallied.
